@@ -1,0 +1,22 @@
+{
+ "pair_id": "akkad-pair1", 
+ "domain": "psychology",
+ "paper_a": {
+  "title": "Temporal binding is enhanced in social contexts" , 
+  "authors": "Vogel, D. H. V., Jording, M., Esser, C., Weiss, P. H., Vogeley, K.", 
+  "year": 2021,
+  "doi_or_url": "https://doi.org/10.3758/s13423-021-01928-7" 
+ },
+ "paper_b": {
+ "title": "Temporal binding and social perception - A replication study", 
+ "authors": "Vogel, D. H. V., Woschei, M., Jording, M., Weiss, P. H., Vogeley, K.", 
+ "year": 2026, 
+ "doi_or_url": "https://doi.org/10.1371/journal.pone.0352510"
+ },
+ "conflicting_claim": "A face-like stimulus increases the temporal binding between a voluntary action and its effect, known as social hyperbinding.", 
+ "conflict_type": "replication_failure",
+ "evidence_a": "Experiment 2, Results and figure 4: significant story x stimulus interaction (F(1 , 31) = 5.85, p = 0.022). The abstract states social hyperbinding is driven by belief in a human partner and by a face-like stimulus." ,
+ "evidence_b": "Section 3 (Results) and table 1: agency x stimulus interaction is not significant (t = -1.823 , p = 0.076), the main effect of agency is not significant (p = 0.418). Discussion states the data do not replicate the key interaction effects",
+ "explanation": "Paper A reports that a face-like stimulus increases temporal binding, while paper B, using the same stimuli and task finds no significant temporal binding or social hyperbinding for face stimuli. Unlike paper A, paper B did not use a cover story making participants believe they are interacting with a real person, so the face was presented without social belief. Paper B also had only a moderate statistical power (0.48) for the key interaction, so a smaller effect may have gone undetected"
+}
+

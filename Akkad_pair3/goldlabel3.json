@@ -1,0 +1,21 @@
+{
+ "pair_id": "akkad-pair3",
+ "domain": "medicine",
+ "paper_a": {
+  "title": "Cardiovascular Risk Reduction with Icosapent Ethyl for Hypertriglyceridemia",
+  "authors": "Bhatt, D. L., Steg, P. G., Miller, M., et al. (REDUCE-IT Investigators)",
+  "year": 2019,
+  "doi_or_url": "https://doi.org/10.1056/NEJMoa1812792"
+ },
+ "paper_b": {
+ "title": "Effect of High-Dose Omega-3 Fatty Acids vs Corn Oil on Major Adverse Cardiovascular Events in Patients at High Cardiovascular Risk: The STRENGTH Randomized Clinical Trial",
+ "authors": "Nicholls, S. J., Lincoff, A. M., Garcia, M., et al.",
+ "year": 2020,
+ "doi_or_url": "https://pure.amsterdamumc.nl/ws/portalfiles/portal/173163671/Effect-of-high-dose-omega-3-fatty-acids-vs-corn-oil-on-major-adverse-cardiovascular-events-in-patients-at-high-cardiovas.pdf"
+ },
+ "conflicting_claim": "High-dose (4 g per day) omega-3 fatty acid treatment reduces major cardiovascular events in statin-treated patients with high triglycerides and high cardiovascular risk.",
+ "conflict_type": "contradictory_results",
+ "evidence_a": "Abstract and Results: in 8179 statin-treated patients followed for a median of 4.9 years, the primary end point occurred in 17.2% of the icosapent ethyl group vs 22.0% of the placebo (mineral oil) group (hazard ratio 0.75, 95% CI 0.68-0.83).",
+ "evidence_b": "Abstract, Results (Table 2, Figure 2): in 13078 patients, the primary end point occurred in 12% with omega-3 carboxylic acid vs 12.2% with corn oil (hazard ratio 0.99, 95% CI 0.90-1.09, P = .84); the trial was stopped early for futility. Discussion (p. 2276) directly contrasts these findings with REDUCE-IT.",
+ "explanation": "Both are large randomized trials testing 4 g per day of omega-3 fatty acids in similar high-risk, statin-treated patients, but Paper A found a 25 percent reduction in cardiovascular events while Paper B found no benefit. The trials used different drugs: Paper A used purified EPA (icosapent ethyl), while Paper B used a mixture of EPA and DHA in a carboxylic acid formulation. They also used different comparators: Paper A used mineral oil, which raised inflammation markers (C-reactive protein increased by more than 30%) and may have worsened outcomes in the placebo group, whereas Paper B used corn oil as a more neutral comparator."
+}

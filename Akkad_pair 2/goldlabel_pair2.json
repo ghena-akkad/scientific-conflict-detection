@@ -1,0 +1,22 @@
+{
+ "pair_id": "akkad-pair2", 
+ "domain": "economics",
+ "paper_a": {
+  "title": "Growth in a Time of Debt", 
+  "authors": "Reinhart, C. M., Rogoff, K. S.", 
+  "year": 2010,
+  "doi_or_url": "https://www.nber.org/papers/w15639" 
+ },
+ "paper_b": {
+  "title": "Does High Public Debt Consistently Stifle Economic Growth? A Critique of Reinhart and Rogoff", 
+  "authors": "Herndon, T., Ash, M., Pollin, R.", 
+  "year": 2013, 
+  "doi_or_url": "https://peri.umass.edu/wp-content/uploads/joomla/images/WP322.pdf"
+ },
+ "conflicting_claim": "When a public debt exceeds 90% GDP, the economic growth drops sharply (average real GDP growth of -0.1% for advanced economies, 1946-2009).", 
+ "conflict_type": "methodological_disagreement",
+ "evidence_a": "Abstract: above 90% debt/GDP, median growth falls by 1% and average growth falls considerably more. Figure 2 and Appendix Table 1 (line 'Average 1946-2009'): average real GDP growth of 4.1%, 2.8%, 2.8% and -0.1% across the four debt categories." ,
+ "evidence_b": "Abstract and Section 1, Table 1: correctly calculated, average growth above 90% debt/GDP is 2.2%, not -0.1%. Section 2 (Replication) and Tables 2-3: the difference comes from selective exclusion of years for Australia, Canada and New Zealand, a spreadsheet coding error that omitted five countries, and equal weighting by country instead of by country-year.",
+ "explanation": "Both papers use the same dataset on 20 advanced economies, but Paper B finds that Paper A's sharp growth decline above 90% debt is caused by how the data were processed. Paper A excluded some available early years, a spreadsheet formula left out five countries, and each country was weighted equally regardless of how many years it spent above 90% debt, which let a single year of -7.6% growth in New Zealand weigh as much as 19 years for the United Kingdom. After correcting these issues, average growth above 90% debt is 2.2%, not dramatically different from lower debt levels."
+}
+

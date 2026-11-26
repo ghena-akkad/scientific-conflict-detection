@@ -1,0 +1,22 @@
+{
+  "pair_id": "akkad-pair2",
+  "strategy": "structured_comparison",
+  "model": "openai/gpt-oss-20b",
+  "output": {
+    "conflicting_claim": "The impact of public debt above 90% of GDP on real GDP growth.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A reports a negative effect of debt above 90% on growth, while Paper B finds no negative effect and even a positive average growth. The two studies therefore present opposing conclusions about the same research question."
+  },
+  "comparison": {
+    "paper_a": {
+      "research_question": "How do government debt levels and external debt affect real GDP growth and inflation across countries and over time?",
+      "method_sample": "Panel analysis of 44 countries over ~200 years, 3,700 annual observations covering diverse political systems, institutions, and exchange rate regimes.",
+      "main_results": "Growth declines when debt/GDP exceeds 90%; emerging markets hit a 60% external debt threshold; no contemporaneous inflation link for advanced economies, but inflation rises sharply with debt in emerging markets."
+    },
+    "paper_b": {
+      "research_question": "Does high public debt (over 90% of GDP) consistently reduce GDP growth, as claimed by Reinhart and Rogoff?",
+      "method_sample": "Replication of Reinhart & Rogoff using corrected coding, selective data inclusion, and proper weighting across 20 advanced economies in the post‑war period.",
+      "main_results": "Average growth at debt/GDP >90% is 2.2% (positive), not –0.1%; the debt‑growth relationship varies by period and country, contradicting the claim that high debt uniformly reduces growth."
+    }
+  }
+}

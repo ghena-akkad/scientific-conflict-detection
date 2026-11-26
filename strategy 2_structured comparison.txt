@@ -1,0 +1,32 @@
+You will now read the abstracts of two scientific papers that address the same research question.
+
+<paper_a>
+{paper_a}
+</paper_a>
+
+<paper_b>
+{paper_b}
+</paper_b>
+
+First, fill in a short comparison of the two papers. For each paper, give its research question, its method/sample, and its main results.
+
+Only then, based on this comparison, identify the main claim on which the two papers disagree, the type of conflict, and explain the disagreement.
+
+The conflict type must be exactly one of these values:
+- contradictory_results: the studies report opposing findings for the same question.
+- methodological_disagreement: differences in methods, data, or experimental setups lead to different conclusions.
+- replication_failure: a later study cannot reproduce a result reported by an earlier study.
+- definition_scope_mismatch: the apparent conflict comes from different definitions, populations, or conditions.
+- effect_size_disagreement: both studies find an effect in the same direction but estimate very different magnitudes.
+- outdated_information: a claim from an earlier paper is challenged by more recent evidence.
+
+Return only a JSON object with exactly these fields, in this order, and no markdown or other text. Fill in the "comparison" field first, then the other three:
+{
+  "comparison": {
+    "paper_a": {"research_question": "...", "method_sample": "...", "main_results": "..."},
+    "paper_b": {"research_question": "...", "method_sample": "...", "main_results": "..."}
+  },
+  "conflicting_claim": "the main claim on which Paper A and Paper B disagree",
+  "conflict_type": "one of the six values above",
+  "explanation": "between 2 and 4 sentences explaining the disagreement"
+}

@@ -1,0 +1,10 @@
+{
+  "pair_id": "akkad-pair1",
+  "strategy": "zero_shot",
+  "model": "openai/gpt-oss-20b",
+  "output": {
+    "conflicting_claim": "Whether face-like stimuli elicit social hyperbinding (enhanced temporal binding) in action-effect tasks",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A reports a pronounced social hyperbinding effect when participants interact with face-like stimuli, whereas Paper B finds no evidence of temporal binding or social hyperbinding for face perception. The two studies therefore present opposing results on the same research question."
+  }
+}

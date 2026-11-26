@@ -1,0 +1,22 @@
+{
+  "pair_id": "akkad-pair1",
+  "strategy": "structured_comparison",
+  "model": "openai/gpt-oss-20b",
+  "output": {
+    "conflicting_claim": "Whether temporal binding is enhanced for face-like stimuli (social hyperbinding)",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A reports a significant social hyperbinding effect for face-like stimuli, whereas Paper B finds no evidence of temporal binding for face perception. Both studies address the same question but arrive at opposite conclusions, constituting contradictory results."
+  },
+  "comparison": {
+    "paper_a": {
+      "research_question": "Does temporal binding differ when participants believe they are interacting with a human versus a computer and when the interaction is mediated by a face-like versus an abstract stimulus?",
+      "method_sample": "Two experiments with participants performing self-initiated actions and observing either a face-like or abstract stimulus, with belief manipulation (human vs computer) and stimulus type manipulation; sample size not specified.",
+      "main_results": "Temporal binding was stronger for self-initiated actions that produced a personal event, indicating a social hyperbinding effect driven by both belief in a human partner and face-like stimuli; no additive effect when combining top-down and bottom-up cues; social information was prioritized for TB."
+    },
+    "paper_b": {
+      "research_question": "Is social hyperbinding present for face perception, specifically when participants actively manipulate gaze direction versus passive observation?",
+      "method_sample": "40 participants performed a duration estimation task across four blocks: active gaze manipulation, active geometric pattern manipulation, passive gaze observation, passive geometric pattern observation.",
+      "main_results": "Only a trend toward shorter time estimates for active gaze manipulation was observed; no significant temporal binding or social hyperbinding for face stimuli was found, challenging the theory of social hyperbinding for face perception."
+    }
+  }
+}

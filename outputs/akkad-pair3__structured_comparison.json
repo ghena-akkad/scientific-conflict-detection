@@ -1,0 +1,22 @@
+{
+  "pair_id": "akkad-pair3",
+  "strategy": "structured_comparison",
+  "model": "openai/gpt-oss-20b",
+  "output": {
+    "conflicting_claim": "Omega‑3 fatty acid therapy reduces major adverse cardiovascular events in statin‑treated high‑risk patients.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A reports a 25 % relative risk reduction in the composite cardiovascular endpoint with icosapent ethyl, whereas Paper B finds no benefit with a mixed EPA/DHA omega‑3 carboxylic acid formulation. The disagreement is therefore a direct contradiction of results for the same clinical question, despite differences in formulation and patient characteristics."
+  },
+  "comparison": {
+    "paper_a": {
+      "research_question": "Does icosapent ethyl reduce major adverse cardiovascular events in statin‑treated patients with elevated triglycerides?",
+      "method_sample": "Randomized, double‑blind, placebo‑controlled trial of 8,179 patients on statins with TG 135‑499 mg/dL; 4 g/day icosapent ethyl vs placebo; median follow‑up 4.9 years.",
+      "main_results": "Primary composite endpoint 17.2% vs 22.0% (HR 0.75, 95% CI 0.68‑0.83); key secondary 11.2% vs 14.8% (HR 0.74). Significant reduction in CV death and other ischemic events."
+    },
+    "paper_b": {
+      "research_question": "Does omega‑3 carboxylic acid (EPA+DHA) reduce major adverse cardiovascular events in statin‑treated high‑risk patients with hypertriglyceridemia and low HDL?",
+      "method_sample": "Randomized, double‑blind, multicenter trial of 13,078 patients on statins; 4 g/day omega‑3 CA vs corn oil; median follow‑up ~3.5 years; 96.6% completed.",
+      "main_results": "Primary composite endpoint 12.0% vs 12.2% (HR 0.99, 95% CI 0.90‑1.09); no significant difference; higher GI adverse events in omega‑3 CA group."
+    }
+  }
+}

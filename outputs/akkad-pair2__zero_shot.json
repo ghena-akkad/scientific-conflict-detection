@@ -1,0 +1,10 @@
+{
+  "pair_id": "akkad-pair2",
+  "strategy": "zero_shot",
+  "model": "openai/gpt-oss-20b",
+  "output": {
+    "conflicting_claim": "Whether a public debt-to-GDP ratio above 90% reduces real GDP growth",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A reports a clear negative impact of debt ratios above 90% on growth, with median growth falling by about one percent and average growth falling even more. Paper B, by correcting earlier coding errors, finds that the average growth rate for debt ratios above 90% is actually positive (2.2 %) and not markedly lower than for lower debt levels. Thus the two studies present opposing conclusions about the effect of high public debt on growth."
+  }
+}

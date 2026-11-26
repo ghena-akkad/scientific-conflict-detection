@@ -1,0 +1,10 @@
+{
+  "pair_id": "akkad-pair3",
+  "strategy": "zero_shot",
+  "model": "openai/gpt-oss-20b",
+  "output": {
+    "conflicting_claim": "Whether omega‑3 fatty acid therapy reduces major adverse cardiovascular events in statin‑treated patients with high cardiovascular risk",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A reports that icosapent ethyl (EPA) significantly lowered the composite of cardiovascular death, nonfatal MI, stroke, revascularization, or unstable angina, whereas Paper B found no significant difference between a combined EPA/DHA omega‑3 carboxylic acid formulation and corn oil on the same composite outcome. The two studies therefore present opposing findings on the efficacy of omega‑3 supplementation for cardiovascular risk reduction in a similar high‑risk population."
+  }
+}
